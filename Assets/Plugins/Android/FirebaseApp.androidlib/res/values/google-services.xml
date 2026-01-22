@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id">
+  <string name="firebase_database_url" translatable="false">https://proiect-facultate-8d554-default-rtdb.europe-west1.firebasedatabase.app</string>
+  <string name="gcm_defaultSenderId" translatable="false">24292341540</string>
+  <string name="google_storage_bucket" translatable="false">proiect-facultate-8d554.firebasestorage.app</string>
+  <string name="project_id" translatable="false">proiect-facultate-8d554</string>
+  <string name="google_api_key" translatable="false">AIzaSyDIQ4xKTDEfBrEzRhyliiJdEP_Js7Uo-FE</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDIQ4xKTDEfBrEzRhyliiJdEP_Js7Uo-FE</string>
+  <string name="google_app_id" translatable="false">1:24292341540:android:711eae864bcae2c2d425b1</string>
+</resources>
